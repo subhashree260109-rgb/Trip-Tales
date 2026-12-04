@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TripTales | Discover. Explore. Share.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">✈</span>
+            Trip<span>Tales.</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#stories">Stories</a>
+        </nav>
+
+        <a href="#write" class="nav-button">Share Your Story ↗</a>
+    </header>
+
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="eyebrow">✦ YOUR NEXT ADVENTURE STARTS HERE</p>
+
+                <h1>
+                    The world is a book.<br>
+                    <span>Go write your story.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover beautiful destinations, explore new cultures
+                    and share the unforgettable moments of your journey.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#destinations" class="primary-button">
+                        Explore Destinations →
+                    </a>
+
+                    <a href="#write" class="secondary-button">
+                        Write a Story
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>🌍</span>
+                    <p>Explore more. Experience more. Remember forever.</p>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1000"
+                    alt="Beautiful mountain lake travel destination"
+                >
+
+                <div class="image-label">
+                    <span>📍</span>
+                    <div>
+                        <strong>Beautiful Places</strong>
+                        <small>Waiting to be explored</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Destination Section -->
+        <section class="destinations section" id="destinations">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE THE WORLD</p>
+                    <h2>Find your next escape.</h2>
+                </div>
+
+                <p class="section-description">
+                    A little inspiration for your next great adventure.
+                </p>
+            </div>
+
+            <div class="destination-grid">
+
+                <article class="destination-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=700"
+                        alt="New York city"
+                    >
+                    <div class="destination-info">
+                        <span>🇺🇸 USA</span>
+                        <h3>New York</h3>
+                        <p>The city that never sleeps.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700"
+                        alt="Mountain landscape"
+                    >
+                    <div class="destination-info">
+                        <span>🏔️ NATURE</span>
+                        <h3>Mountain Escape</h3>
+                        <p>Find peace in the mountains.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=700"
+                        alt="Italian coastal village"
+                    >
+                    <div class="destination-info">
+                        <span>🇮🇹 ITALY</span>
+                        <h3>Coastal Italy</h3>
+                        <p>Where every view feels magical.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- Stories Section -->
+        <section class="stories section" id="stories">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">TRAVEL JOURNAL</p>
+                    <h2>Stories from the world.</h2>
+                </div>
+            </div>
+
+            <div class="story-grid" id="storyList">
+
+                <!-- JavaScript displays stories here -->
+
+            </div>
+
+            <p class="empty-message" id="emptyMessage">
+                No stories found. Be the first to share your adventure!
+            </p>
+
+        </section>
+
+
+        <!-- Write Story Section -->
+        <section class="write-section" id="write">
+
+            <div class="write-intro">
+                <p class="eyebrow">YOUR JOURNEY MATTERS</p>
+
+                <h2>Every journey has a story. What's yours?</h2>
+
+                <p>
+                    Share your favourite travel memories, special places
+                    and unforgettable experiences with the world.
+                </p>
+
+                <div class="write-decoration">
+                    ✈ &nbsp; Your story. Your adventure. Your memories.
+                </div>
+            </div>
+
+
+            <div class="form-card">
+
+                <h3>Write Your Travel Story</h3>
+                <p class="form-subtitle">
+                    Turn your travel memories into a beautiful story.
+                </p>
+
+                <form id="storyForm">
+
+                    <label for="title">Story Title</label>
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Give your adventure a title..."
+                    >
+
+                    <label for="author">Your Name</label>
+                    <input
+                        type="text"
+                        id="author"
+                        placeholder="Enter your name"
+                    >
+
+                    <label for="location">Destination</label>
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Where did you travel?"
+                    >
+
+                    <label for="story">Your Travel Story</label>
+                    <textarea
+                        id="story"
+                        rows="6"
+                        placeholder="Tell us about your amazing experience..."
+                    ></textarea>
+
+                    <p id="errorMessage" class="error-message"></p>
+
+                    <button type="submit" class="publish-button">
+                        Publish My Story ↗
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-logo">
+            ✈ TripTales.
+        </div>
+
+        <p>
+            Collect moments, not things. Keep your travel stories alive.
+        </p>
+
+        <div class="footer-bottom">
+            © 2026 TripTales. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
